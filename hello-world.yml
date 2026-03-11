@@ -1,0 +1,12 @@
+name: My First Action             # Името на целия работен процес
+on: [push]                        # Събитието, което го стартира (всеки push)
+
+jobs:
+  say-hello:                      # Име на задачата
+    runs-on: ubuntu-latest        # Операционната система (виртуална машина)
+    steps:
+      - name: Checkout code       # Стъпка 1: Изтегляне на вашия код в машината
+        uses: actions/checkout@v4
+
+      - name: Greet the user      # Стъпка 2: Изпълнение на команда
+        run: echo "Здравей! Твоят първи GitHub Action работи успешно!"
